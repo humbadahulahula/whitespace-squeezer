@@ -5,6 +5,7 @@
 [![reward](https://make.fun/badge/u-hazel-marten-61-8892-whitespace-squeezer-fastest-3c064f36/humbadahulahula/whitespace-squeezer/reward.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-whitespace-squeezer-fastest-3c064f36?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-whitespace-squeezer-fastest-3c064f36)
 
 Fast whitespace normalizer for Node 22.
+[Bounty on make.fun](https://make.fun/bounty/u-hazel-marten-61-8892-whitespace-squeezer-fastest-3c064f36)
 Runs of spaces and tabs collapse to a single space.
 Every line is trimmed at both ends.
 Empty lines stay empty and newlines are never added or removed.

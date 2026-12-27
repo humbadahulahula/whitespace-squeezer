@@ -6,10 +6,11 @@
 // so UTF-8 content passes through untouched. Two native regex passes do
 // the work: first collapse runs, then remove the single space that can
 // remain at either end of a line.
+// Collapse space/tab runs and trim each line.
 import { readFileSync } from "node:fs";
 
 const text = readFileSync(process.argv[2], "latin1");
 const normalized = text
   .replace(/[ \t]+/g, " ")
   .replace(/^ | (?=\r?\n|$)/gm, "");
-process.stdout.write(normalized, "latin1");
+process.stdout.write(normalized, "latin1"); // bytes round-trip
